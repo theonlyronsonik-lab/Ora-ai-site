@@ -1,0 +1,15 @@
+html,body,#__next{height:100%}body{margin:0;font-family:Inter,system-ui,Arial;background:linear-gradient(180deg,#0b0f17,#1b1330);color:#F5F3FF;-webkit-font-smoothing:antialiased}
+.container{max-width:1100px;margin:0 auto;padding:0 24px}
+.header{position:fixed;top:0;left:0;right:0;background:rgba(2,6,23,0.35);backdrop-filter:blur(8px);z-index:60}
+.header-inner{display:flex;align-items:center;justify-content:space-between;padding:12px}
+.brand{display:flex;align-items:center;gap:12px}
+.brand img{width:44px;height:44px}
+.nav a{margin-left:16px;color:#cfc3ff;text-decoration:none}
+.hero{padding-top:110px;padding-bottom:40px}
+.hero-title{font-family:Poppins, sans-serif;font-size:40px;margin:0}
+.hero-sub{color:#B8B8D1;margin-top:8px}
+.btn-primary{background:linear-gradient(90deg,#8A2BE2,#C084FC);color:#0b0511;padding:10px 16px;border-radius:999px;font-weight:700}
+.section{padding:56px 0}
+.card{background:rgba(255,255,255,0.03);padding:16px;border-radius:10px;border:1px solid rgba(255,255,255,0.02)}
+.footer{padding:28px 0;text-align:center;color:#B8B8D1}
+@media(max-width:900px){.nav{display:none}.hero-title{font-size:28px}}
